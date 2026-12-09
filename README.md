@@ -5,7 +5,7 @@
 
 Este proyecto presenta un dashboard interactivo desarrollado en Streamlit a partir del conjunto de datos IBM HR Analytics Employee Attrition & Performance. El objetivo del análisis es identificar patrones relacionados con la rotación de empleados, considerando variables demográficas, laborales y económicas como edad, experiencia profesional, departamento, nivel jerárquico e ingresos mensuales.
 
-El conjunto de datos contiene información de 1470 empleados y 35 variables. Durante el análisis exploratorio se estudiaron relaciones entre variables, diferencias entre empleados que permanecen en la organización y quienes la abandonan, así como la presencia de valores atípicos en los ingresos. El dashboard permite explorar de forma interactiva los datos mediante filtros y visualizaciones dinámicas orientadas a una audiencia no técnica. 【1-41bc43】
+El conjunto de datos contiene información de 1470 empleados y 35 variables. Durante el análisis exploratorio se estudiaron relaciones entre variables, diferencias entre empleados que permanecen en la organización y quienes la abandonan, así como la presencia de valores atípicos en los ingresos. El dashboard permite explorar de forma interactiva los datos mediante filtros y visualizaciones dinámicas orientadas a una audiencia no técnica. 
 
 ### Dataset utilizado
 
@@ -32,11 +32,10 @@ https://tu-dashboard.streamlit.app
 ### Hallazgos principales
 
 - Existe una fuerte asociación entre el nivel del cargo (JobLevel) y el ingreso mensual (MonthlyIncome), con una correlación de 0.9503. 【1-41bc43】
-- Los empleados con mayor experiencia laboral suelen presentar ingresos más altos. 【1-41bc43】
-- Los empleados que permanecen en la empresa tienen ingresos promedio superiores a quienes abandonan la organización. 【1-41bc43】
-- Se identificaron 114 valores atípicos en MonthlyIncome, asociados principalmente a cargos de mayor nivel jerárquico. 【1-41bc43】
-- La prueba t indicó diferencias estadísticamente significativas entre los ingresos promedio de quienes permanecen y quienes abandonan la empresa. 【1-41bc43】
-
+- Los empleados con mayor experiencia laboral suelen presentar ingresos más altos. 
+- Los empleados que permanecen en la empresa tienen ingresos promedio superiores a quienes abandonan la organización. 
+- Se identificaron 114 valores atípicos en MonthlyIncome, asociados principalmente a cargos de mayor nivel jerárquico. 
+- La prueba t indicó diferencias estadísticamente significativas entre los ingresos promedio de quienes permanecen y quienes abandonan la empresa. 
 ### Instalación y ejecución local
 
 1. Clonar el repositorio:
