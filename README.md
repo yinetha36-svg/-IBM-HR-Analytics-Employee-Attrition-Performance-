@@ -31,7 +31,7 @@ https://tu-dashboard.streamlit.app
 
 ### Hallazgos principales
 
-- Existe una fuerte asociación entre el nivel del cargo (JobLevel) y el ingreso mensual (MonthlyIncome), con una correlación de 0.9503. 【1-41bc43】
+- Existe una fuerte asociación entre el nivel del cargo (JobLevel) y el ingreso mensual (MonthlyIncome), con una correlación de 0.9503.
 - Los empleados con mayor experiencia laboral suelen presentar ingresos más altos. 
 - Los empleados que permanecen en la empresa tienen ingresos promedio superiores a quienes abandonan la organización. 
 - Se identificaron 114 valores atípicos en MonthlyIncome, asociados principalmente a cargos de mayor nivel jerárquico. 
