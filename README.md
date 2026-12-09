@@ -17,17 +17,12 @@ WA_Fn-UseC_-HR-Employee-Attrition.csv
 
 ### Captura del dashboard
 
-Agregar aquí una captura del dashboard una vez se encuentre publicado.
+<img width="1359" height="558" alt="image" src="https://github.com/user-attachments/assets/6a5b0033-5c82-4085-84a1-144e58b4d264" />
 
-captura_dashboard.png
 
 ### Dashboard publicado en Streamlit
 
-Agregar aquí la URL pública de Streamlit una vez desplegada.
-
-Ejemplo:
-
-https://tu-dashboard.streamlit.app
+https://ibm-hr-attrition-dashboard-93owpyrtrbxm4xxayzhvxs.streamlit.app/
 
 ### Hallazgos principales
 
