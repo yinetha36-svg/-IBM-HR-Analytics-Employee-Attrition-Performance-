@@ -4,18 +4,12 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from scipy.stats import ttest_ind
 
-# ---------------------------------------------------
-# CONFIGURACIÓN
-# ---------------------------------------------------
 
 st.set_page_config(
     page_title="IBM HR Analytics Dashboard",
     layout="wide"
 )
 
-# ---------------------------------------------------
-# CARGA DE DATOS
-# ---------------------------------------------------
 
 @st.cache_data
 def cargar_datos():
@@ -32,10 +26,6 @@ df["Age_Category"] = pd.cut(
     labels=["Jóvenes", "Adultos", "Mayores"]
 )
 
-# ---------------------------------------------------
-# TITULO
-# ---------------------------------------------------
-
 st.title(
     "Dashboard de Rotación de Empleados"
 )
@@ -46,9 +36,6 @@ st.markdown("""
 Análisis interactivo de factores asociados con la permanencia y rotación de empleados.
 """)
 
-# ---------------------------------------------------
-# SIDEBAR
-# ---------------------------------------------------
 
 st.sidebar.header("Filtros")
 
@@ -68,9 +55,6 @@ edad = st.sidebar.slider(
     )
 )
 
-# ---------------------------------------------------
-# FILTROS
-# ---------------------------------------------------
 
 dff = df[
     (df["Department"].isin(departamentos))
@@ -83,10 +67,6 @@ if dff.empty:
         "No existen datos para los filtros seleccionados."
     )
     st.stop()
-
-# ---------------------------------------------------
-# MÉTRICAS
-# ---------------------------------------------------
 
 c1, c2, c3 = st.columns(3)
 
@@ -111,9 +91,6 @@ c3.metric(
     )
 )
 
-# ---------------------------------------------------
-# PESTAÑAS
-# ---------------------------------------------------
 
 tab1, tab2, tab3, tab4 = st.tabs([
     "Exploración",
@@ -122,9 +99,6 @@ tab1, tab2, tab3, tab4 = st.tabs([
     "Hallazgos"
 ])
 
-# ---------------------------------------------------
-# EXPLORACIÓN
-# ---------------------------------------------------
 
 with tab1:
 
@@ -142,9 +116,6 @@ with tab1:
         dff.describe()
     )
 
-# ---------------------------------------------------
-# VISUALIZACIONES
-# ---------------------------------------------------
 
 with tab2:
 
@@ -152,7 +123,6 @@ with tab2:
         "Visualizaciones"
     )
 
-    # GRAFICO 1
 
     fig1, ax1 = plt.subplots(
         figsize=(8, 5)
@@ -185,7 +155,6 @@ with tab2:
         "La mayoría de los empleados permanece en la organización y una proporción menor presenta rotación laboral."
     )
 
-    # GRAFICO 2
 
     fig2, ax2 = plt.subplots(
         figsize=(8, 5)
@@ -219,7 +188,6 @@ with tab2:
         "Los empleados con más años de experiencia suelen presentar ingresos mensuales más elevados."
     )
 
-    # GRAFICO 3
 
     fig3, ax3 = plt.subplots(
         figsize=(10, 6)
@@ -255,9 +223,6 @@ with tab2:
         "Los empleados de mayor edad presentan una mayor dispersión salarial y los ingresos más altos."
     )
 
-# ---------------------------------------------------
-# VALIDACIÓN ESTADÍSTICA
-# ---------------------------------------------------
 
 with tab3:
 
@@ -290,7 +255,7 @@ with tab3:
         promedio_yes = grupo_yes.mean()
 
         st.markdown("""
-### Interpretación para audiencia no técnica
+
 """)
 
         if p < 0.05:
@@ -337,9 +302,6 @@ Con los filtros actuales no existen suficientes registros para realizar la prueb
 """
         )
 
-# ---------------------------------------------------
-# HALLAZGOS
-# ---------------------------------------------------
 
 with tab4:
 
