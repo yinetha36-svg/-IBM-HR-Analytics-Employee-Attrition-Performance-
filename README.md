@@ -14,7 +14,7 @@ Archivo utilizado:
 
 WA_Fn-UseC_-HR-Employee-Attrition.csv
 
-### Captura del dashboard
+### Captura de pantalla del dashboard funcionando
 
 <img width="1359" height="558" alt="image" src="https://github.com/user-attachments/assets/6a5b0033-5c82-4085-84a1-144e58b4d264" />
 
