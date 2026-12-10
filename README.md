@@ -1,4 +1,3 @@
-# Dashboard de Rotación de Empleados
 ## IBM HR Analytics Employee Attrition & Performance
 
 ### Descripción del proyecto
